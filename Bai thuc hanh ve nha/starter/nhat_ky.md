@@ -10,8 +10,8 @@ Cột bằng chứng ghi điều công cụ báo hoặc số đo bạn đọc đ
 | Đoạn mã AI viết | Quyết định | Lý do | Bằng chứng |
 |---|---|---|---|
 | Tiêu đề của mục "Câu hỏi thường gặp" | Giữ | Cùng cấp với mục "Đăng ký" | Script: mục "Dàn ý của trang khớp với đề" đạt |
-| <header>, <main>, <section>, <footer> | Sửa|Thay bằng những thẻ đã học như h1, h2, p, div nếu cần.| Script báo mục “Chỉ dùng thẻ đã học ở buổi này” chưa đạt; sau khi sửa, mục này đạt. |
-|<img src="images/ap-phich.png" alt="Áp phích giải chạy Một Vòng Sân Trường">|Sửa |Cần bổ sung width và height bằng số nguyên để khai báo kích thước ảnh đúng tỷ lệ.| kích thước hiển thị đúng tỷ lệ” chưa đạt vì thiếu width và height.|
+|Các phần chính :  header , main , section, footer | Sửa|Thay bằng những thẻ đã học như h1, h2, p, div nếu cần.| Script báo mục “Chỉ dùng thẻ đã học ở buổi này” chưa đạt; sau khi sửa, mục này đạt. |
+| img src="images/ap-phich.png" alt="Áp phích giải chạy Một Vòng Sân Trường"|Sửa |Cần bổ sung width và height bằng số nguyên để khai báo kích thước ảnh đúng tỷ lệ.| Kích thước hiển thị đúng tỷ lệ” chưa đạt vì thiếu width và height.|
 
 ## Câu lệnh đã gửi cho AI
 Hướng dẫn fix những lỗi đang còn tích chưa đạt và có giải thích dễ hiểu + kèm ảnh + thắc mắc đang gặp 
